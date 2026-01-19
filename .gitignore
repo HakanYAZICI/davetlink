@@ -1,0 +1,28 @@
+# Env files
+.env*
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+public/build/
+.nuxt/
+.output/
+dist/
+
+# OS files
+__MACOSX/
+
+# Cache / logs
+.cache/
+.cache/*
+logs/
+log/
+*.log
+.tmp/
+tmp/
+
+# Misc build artifacts
+*.tgz
+*.tar.gz
